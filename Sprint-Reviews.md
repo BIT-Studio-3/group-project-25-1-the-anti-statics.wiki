@@ -1,4 +1,4 @@
-## Fortnightly Sprint reviews will be documented here:
+# Fortnightly Sprint reviews will be documented here:
 
 ### Week 1
 #### Scrum Master: Samuel Batchelor
