@@ -22,8 +22,8 @@
 2. More frontend development.
 3. Add more to pages that are still blank and need more work implemented.
 4. Make sure everyone gets to do a code review and contribute features to the project.
-5. Knowing when to close GitHub issues more efficently.
-6. Get more efficent with using GitHub labels
+5. Knowing when to close GitHub issues more efficiently.
+6. Get more efficient with using GitHub labels
 to distinguish issues.
 7. Update the coding or team standards when necessary.
 8. Continue to making sure **everyone** feels included and being part of a team.
@@ -31,8 +31,8 @@ to distinguish issues.
 
 ### What could we do differently?
 1. Work on what data can be viewed by particular agencies on each page.
-2. Dividing backend and frontend tasks into sepereate responsibilties.
+2. Dividing backend and frontend tasks into separate responsibilities.
 3. Start implementing some more backend development.
-4. Figure out what to remove from exisiting codebase.
+4. Figure out what to remove from existing codebase.
 5. Find some New Zealand specific APIs.
 6. Keep our Product Owner (Elise) regularly informed.
