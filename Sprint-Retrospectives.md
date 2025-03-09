@@ -17,7 +17,7 @@
 10. We all contributed something to the project
 11. The use of issue labels on GitHub to categorize and prioritize issues
 
-## What could be improved on?
+### What could be improved on?
 1. Keeping user stories to just stay in the product backlog
 2. More frontend development.
 3. Add more to pages that are still blank and need more work implemented.
