@@ -26,13 +26,12 @@
 6. Get more efficient with using GitHub labels
 to distinguish issues.
 7. Update the coding or team standards when necessary.
-8. Continue to making sure **everyone** feels included and being part of a team.
-9. Improve the backend development.
+8. Continue to making sure **everyone** has enough work to do.
+9. More backend development.
 
 ### What could we do differently?
 1. Work on what data can be viewed by particular agencies on each page.
 2. Dividing backend and frontend tasks into separate responsibilities.
-3. Start implementing some more backend development.
-4. Figure out what to remove from existing codebase.
-5. Find some New Zealand specific APIs.
-6. Keep our Product Owner (Elise) regularly informed.
+3. Figure out what to remove from existing codebase.
+4. Find some New Zealand specific APIs.
+5. Get feedback from Product Owner (Elise).
