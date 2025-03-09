@@ -1,8 +1,9 @@
 # Sprint Retrospectives will be documented here:
 
-## Scrum Master: Samuel Batchelor
+## Week 1:
+### Scrum Master: Samuel Batchelor
 
-## What went well?
+### What went well?
 
 1. We detected basic issues in our website and fixed a good portion of them.
 2. Excellent team communication both in and outside of class.
@@ -28,7 +29,7 @@ to distinguish issues.
 8. Continue to making sure **everyone** feels included and being part of a team.
 9. Improve the backend development.
 
-## What could we do differently?
+### What could we do differently?
 1. Work on what data can be viewed by particular agencies on each page.
 2. Dividing backend and frontend tasks into sepereate responsibilties.
 3. Start implementing some more backend development.
