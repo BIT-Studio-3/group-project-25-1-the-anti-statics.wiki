@@ -35,3 +35,41 @@ to distinguish issues.
 3. Figure out what to remove from existing codebase.
 4. Find some New Zealand specific APIs.
 5. Get feedback from Product Owner (Elise).
+
+# Sprint 2
+
+## Week 4
+## Scrum Master: George Adamson
+
+### What went well?
+1. Stuck to our tasks
+2. Good use of GitHub
+3. API is deployed and functional
+4. Map now has pins
+5. Users will be able to post alerts
+6. Implementing cameras feature
+7. Added mobile compatibility to most pages
+8. New colour theme
+9. Used issue labels well
+
+### What could have gone better?
+1. Even distribution of code reviews - some people did more than others
+2. Pull requests should be closed after about a week
+3. We could have had more stand up meetings
+4. Keep all members in the loop
+5. The tasks could have been distributed better at the beginning of the sprint
+6. We did not update the Kanban regularly enough
+7. Not all the issues being worked on were in the Kanban
+
+### What could we do differently?
+1. Start prioritising issues
+2. Get more familiar with the API - create some issues, add new models
+3. Work on some more frontend stuff
+4. Hold more stand up meetings - at least 3
+5. Make more pages look more natural and readable
+6. Focus more on the user stories - consider what the users will need
+7. Make more sub-issues for issues that are long-term
+8. The previous sprint can be merged into main on he first day of the next sprint
+9. Unused dependencies in code, particularly CSS
+10. Spend less time on one feature if it's taking time away from other features
+11. Finish all pull requests before 10am Friday - the end of the sprint
