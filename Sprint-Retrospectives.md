@@ -1,6 +1,6 @@
 # Sprint Retrospectives will be documented here:
 
-## Week 1:
+## Sprint 1:
 ### Scrum Master: Samuel Batchelor
 
 ### What went well?
@@ -36,10 +36,8 @@ to distinguish issues.
 4. Find some New Zealand specific APIs.
 5. Get feedback from Product Owner (Elise).
 
-# Sprint 2
-
-## Week 4
-## Scrum Master: George Adamson
+## Sprint 2
+### Scrum Master: George Adamson
 
 ### What went well?
 1. Stuck to our tasks
