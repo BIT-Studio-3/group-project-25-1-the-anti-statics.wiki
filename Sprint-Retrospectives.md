@@ -1,6 +1,6 @@
 # Sprint Retrospectives will be documented here:
 
-## Sprint 1:
+## Sprint 1
 ### Scrum Master: Samuel Batchelor
 
 ### What went well?
