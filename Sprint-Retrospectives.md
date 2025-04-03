@@ -71,3 +71,27 @@ to distinguish issues.
 9. Unused dependencies in code, particularly CSS
 10. Spend less time on one feature if it's taking time away from other features
 11. Finish all pull requests before 10am Friday - the end of the sprint
+
+##Sprint 3
+What went well?
+1.We got the good amount of work done in both front and backend.
+2.We got the Login page working.
+3.Got all the work done by the very end.
+4. We got the staging API deployed.
+5.Each of us contributed in fixing bugs.
+6. we got the user demand fulfilled by putting alerts on the front page and hazards.
+7. we mad a good login security.
+8. Ben helped to combine the pages together.
+9. Got the ham burger menu done which made the page look cleaner.
+10.Improved the Mobile compatibility feature.
+11. Had a very good team communication.
+12. had a good amount of free time which helped us to work more productive.
+13. We had the documentation to the api.
+
+#What we could have done differently:
+1.Probably can focus more on prioritizing the issues.
+2.Link create branches from issues and link the issues to the Kanban.
+3.Can get more reviews done.
+4.Can have more client meetings.
+5.Solve the merge conflicts locally so we can always know how the website looks like after resolving it.
+6.Scrum master can make the notes for this section on paper so the discussion can go smoothly.
