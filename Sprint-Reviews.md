@@ -13,3 +13,14 @@
 * Deployed website to Netlify (`main` + `STAGING`)
 * Added to project backlog
 * Regular stand-up meetings
+
+### Week 3
+#### Scrum Master: Paras Paras
+
+### Progress:
+*Created the Login Page.
+*Implemented the Damages, Hazards and Resources Frontend and Backend.
+*Improved the Mobile Compatibility.
+*Implemented the Ham burger menu.
+*Condensed some pages.
+*Deployed the staging REST API as a web service on Render.
