@@ -73,6 +73,8 @@ to distinguish issues.
 11. Finish all pull requests before 10am Friday - the end of the sprint
 
 ##Sprint 3
+### Scrum Master: Paras Paras
+
 What went well?
 1.We got the good amount of work done in both front and backend.
 2.We got the Login page working.
