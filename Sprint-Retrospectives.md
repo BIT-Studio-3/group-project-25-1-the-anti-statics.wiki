@@ -72,10 +72,10 @@ to distinguish issues.
 10. Spend less time on one feature if it's taking time away from other features
 11. Finish all pull requests before 10am Friday - the end of the sprint
 
-##Sprint 3
+## Sprint 3
 ### Scrum Master: Paras Paras
 
-###What went well?
+### What went well?
 1.We got the good amount of work done in both front and backend.
 2.We got the Login page working.
 3.Got all the work done by the very end.
@@ -90,7 +90,7 @@ to distinguish issues.
 12. had a good amount of free time which helped us to work more productive.
 13. We had the documentation to the api.
 
-###What we could have done differently:
+### What we could have done differently:
 1.Probably can focus more on prioritizing the issues.
 2.Link create branches from issues and link the issues to the Kanban.
 3.Can get more reviews done.
