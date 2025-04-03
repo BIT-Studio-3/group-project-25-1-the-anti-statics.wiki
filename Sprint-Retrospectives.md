@@ -88,7 +88,7 @@ to distinguish issues.
 10. Improved the Mobile compatibility feature.
 11. Had a very good team communication.
 12. had a good amount of free time which helped us to work more productive.
-13. We had the documentation to the api.
+13. We had the documentation to the API.
 
 ### What we could have done differently:
 1. Probably can focus more on prioritizing the issues.
@@ -97,3 +97,5 @@ to distinguish issues.
 4. Can have more client meetings.
 5. Solve the merge conflicts locally so we can always know how the website looks like after resolving it.
 6. Scrum master can make the notes for this section on paper so the discussion can go smoothly.
+7.Start prioritizing Release notes.
+8.When we are working on a page we should remove it from the navbar.
