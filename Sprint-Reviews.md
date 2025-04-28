@@ -18,9 +18,18 @@
 #### Scrum Master: Paras Paras
 
 ### Progress:
-*Created the Login Page.
-*Implemented the Damages, Hazards and Resources Frontend and Backend.
-*Improved the Mobile Compatibility.
-*Implemented the Ham burger menu.
-*Condensed some pages.
-*Deployed the staging REST API as a web service on Render.
+* Created the Login Page.
+* Implemented the Damages, Hazards and Resources Frontend and Backend.
+* Improved the Mobile Compatibility.
+* Implemented the Ham burger menu.
+* Condensed some pages.
+* Deployed the staging REST API as a web service on Render.
+
+## Week 4
+#### Scrum Master: Benedict O'Neil (done by Sam)
+
+### Progress:
+* Tidied up frontend
+* Fixed the hamburger menu
+* Used a global url file
+* Fixed Render database expiry issue (on main)
