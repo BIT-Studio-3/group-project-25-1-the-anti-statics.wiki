@@ -99,3 +99,21 @@ to distinguish issues.
 6. Scrum master can make the notes for this section on paper so the discussion can go smoothly.
 7.Start prioritizing Release notes.
 8.When we are working on a page we should remove it from the navbar.
+
+## Sprint 4
+### Scrum Master: Benedict O'Neil (done by Sam)
+
+### What went well?
+1. Home page navigation has been improved
+2. Restyled form components
+3. Fixed main production database issue (by using Prisma Postgres)
+4. Fixed map marker boxes issue
+5. Footer restyling
+6. Updated nav and agency select search bar
+7. Aligned main page contents
+8. New background implemented
+
+### What we could have done differently:
+1. Know what issues belong to who
+2. Have more stand-up meetings during the break
+3. Closed finished branches
