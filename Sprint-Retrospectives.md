@@ -137,3 +137,4 @@ to distinguish issues.
 3.We could have had more work done (AS MUCH AS WE CAN!!!)
 4.Balancing frontend and backend workload
 5.Getting more team code reviews done 
+6. Estimating the size of sprints
