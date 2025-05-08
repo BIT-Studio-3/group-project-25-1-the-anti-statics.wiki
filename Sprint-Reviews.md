@@ -1,6 +1,6 @@
 # Sprint reviews will be documented here:
 
-### Week 1
+### Sprint 1
 #### Scrum Master: Samuel Batchelor
 
 ### Progress:
@@ -14,7 +14,7 @@
 * Added to project backlog
 * Regular stand-up meetings
 
-### Week 3
+### Sprint 3
 #### Scrum Master: Paras Paras
 
 ### Progress:
@@ -25,7 +25,7 @@
 * Condensed some pages.
 * Deployed the staging REST API as a web service on Render.
 
-## Week 4
+## Sprint 4
 #### Scrum Master: Benedict O'Neil (done by Sam)
 
 ### Progress:
@@ -33,3 +33,15 @@
 * Fixed the hamburger menu
 * Used a global url file
 * Fixed Render database expiry issue (on main)
+
+
+## Sprint 5
+#### Scrum Master: Hazel Mapuranga
+
+### Progress:
+* Added admin portal
+* API validation and tests
+* Header rate limiting
+
+
+### Reflection
