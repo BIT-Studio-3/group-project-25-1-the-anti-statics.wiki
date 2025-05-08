@@ -117,3 +117,23 @@ to distinguish issues.
 1. Know what issues belong to who
 2. Have more stand-up meetings during the break
 3. Closed finished branches
+
+
+## Sprint 5
+### Scrum Master: Hazel Mapuranga
+
+### What went well?
+1.We got the admin page and subpages implemented
+2.We have a secure response header
+3.We also have rate limiting to reduce number of requests
+4. We have implemented middleware for the API
+5. We have created model tests 
+6.We have created a new database for the API
+
+
+### What we could have done differently:
+1.We could have had more issues assigned to each team member
+2. Maintaining transparency among team
+3.We could have had more work done (AS MUCH AS WE CAN!!!)
+4.Balancing frontend and backend workload
+5.Getting more team code reviews done 
