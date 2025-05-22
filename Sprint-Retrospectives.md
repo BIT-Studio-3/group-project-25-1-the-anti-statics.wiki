@@ -147,13 +147,12 @@ to distinguish issues.
 2. Created a disaster model for the API
 3. Improved website font
 4. Created incident controller page
-5. Admin page
-6. Renamed front-end routes
-7. RSS page canned
-8. Created a response team model.
-9. Implementing location searching feature.
-10. Got user roles implemented on our API
-11. Implemented dark mode
+5. Renamed front-end routes
+6. RSS page canned
+7. Created a response team model.
+8. Implementing location searching feature.
+9. Got user roles implemented on our API
+10. Implemented dark mode
 
 ### What we could have done differently:
 1. Stick to 2 standups per week
