@@ -153,6 +153,7 @@ to distinguish issues.
 8. Created a response team model.
 9. Implementing location searching feature.
 10. Got user roles implemented on our API
+11. Implemented dark mode
 
 ### What we could have done differently:
 1. Stick to 2 standups per week
