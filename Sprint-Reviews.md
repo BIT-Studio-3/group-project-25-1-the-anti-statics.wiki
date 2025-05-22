@@ -45,3 +45,19 @@
 
 
 ### Reflection
+
+## Sprint 6
+#### Scrum Master: Samuel Batchelor
+
+### Progress:
+* Added admin portal
+* Added incident controller page
+* Changed website font
+* Added dark mode
+* Implementing searching feature
+* Starting implementing user roles
+* Renamed front-end routes
+
+### Reflection
+The sprint was the size we expected it to be, and overall it went pretty good.
+
