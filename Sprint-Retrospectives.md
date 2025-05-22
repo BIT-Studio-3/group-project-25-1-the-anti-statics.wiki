@@ -138,3 +138,22 @@ to distinguish issues.
 4.Balancing frontend and backend workload
 5.Getting more team code reviews done 
 6. Estimating the size of sprints
+
+## Sprint 6
+### Scrum Master: Samuel Batchelor
+
+### What went well?
+1. Improve the login page theme
+2. Created a disaster model for the API
+3. Improved website font
+4. Created incident controller page
+5. Admin page
+6. Renamed front-end routes
+7. RSS page canned
+8. Created a response team model.
+9. Implementing location searching feature.
+10. Got user roles implemented on our API
+
+### What we could have done differently:
+1. Stick to 2 standups per week
+
