@@ -61,3 +61,16 @@
 ### Reflection
 The sprint was the size we expected it to be, and overall it went pretty good.
 
+## Sprint 6
+#### Scrum Master: Paras Paras
+
+### Progress:
+* Made incident controller page live.
+* Made Road conditions page usable.
+* Made the admin portal somewhat more live.
+* Fixed the website responsiveness.
+* Implemented the dark mode.
+* Made the login page better. 
+
+### Reflection
+We did plan for the sprint to be the golden sprint, so it was good.
