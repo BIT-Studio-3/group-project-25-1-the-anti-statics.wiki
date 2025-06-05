@@ -157,3 +157,26 @@ to distinguish issues.
 ### What we could have done differently:
 1. Stick to 2 standups per week
 
+## Sprint 7
+### Scrum Master: Paras Paras
+
+### What went well?
+1.we got the road conditions page with things on it.
+2.we got the incident controller page live.
+3.got the dark mode working.
+4.got filtering and sorting for models.
+5.Got login page refactored.
+6.fixed the Ham burger menu and got the in-progress pages on it.
+7.got the weather reports page much better then before.
+8.got the functioning user portal.
+9.got terms and conditions pages.
+10.Had a good transparency of what each team member is doing.
+11.good team communication.
+
+### What we could have done differently:
+1.we could have had more standup meetings.
+2.put more then one commit on a feature branch.
+3.try to stick to the deadlines.
+4.do PR reviews more regularly.
+5.link issues to pull requests in a better way.
+6.create branches from the issues.
